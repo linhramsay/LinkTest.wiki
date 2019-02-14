@@ -1,4 +1,4 @@
-Privacy Policy
+
 
 Ramsayi Entertainment built the Link Test app as a Free app. This SERVICE is provided by Ramsayi Entertainment at no cost and is intended for use as is.
 
